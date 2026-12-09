@@ -14,7 +14,7 @@ var art string
 
 const (
 	// outCols is how many terminal columns wide the picture is printed.
-	outCols = 80
+	outCols = 45
 	// invert flips which parts are drawn: try it if the picture looks like a negative.
 	invert = false
 	// charAspect is how much taller a terminal cell is than it is wide.
