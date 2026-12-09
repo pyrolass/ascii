@@ -27,7 +27,7 @@ const (
 )
 
 // color is the RGB colour the picture is printed in.
-var color = [3]int{185, 110, 255} // purple
+var color = [3]int{255, 79, 216} // purple
 
 func main() {
 	fmt.Printf("\x1b[38;2;%d;%d;%dm%s\x1b[0m\n", color[0], color[1], color[2], toBraille(art, outCols))
