@@ -21,7 +21,7 @@ const (
 	charAspect = 2.0
 
 	// sharpen boosts edges before dots are placed (0 = off, 1-2 is crisp).
-	sharpen = 1.5
+	sharpen = 1.4
 	// contrast pushes greys towards black or white (1 = unchanged).
 	contrast = 1.4
 )
